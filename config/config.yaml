@@ -1,0 +1,38 @@
+# Agent-Hermes Configuration
+# Espaço privado para trabalho de Hermes
+
+profile:
+  name: default
+  model: qwen35-9b
+  provider: llamacpp
+  host: 127.0.0.1
+  port: 8081
+
+workspace:
+  root: /home/USER/Obsidian/Delfos/Lucia/Agent-Hermes
+  scratch: /home/USER/.hermes/cache/scratch
+  
+memory:
+  enabled: true
+  max_chars: 2200
+  storage_path: /home/USER/Obsidian/Delfos/Lucia/Agent-Hermes/.hermes/memories
+  
+skills:
+  enabled: true
+  path: /home/USER/Obsidian/Delfos/Lucia/Agent-Hermes/.hermes/skills
+  
+plugins:
+  enabled: true
+  path: /home/USER/Obsidian/Delfos/Lucia/Agent-Hermes/.hermes/plugins
+
+cron:
+  enabled: true
+  path: /home/USER/Obsidian/Delfos/Lucia/Agent-Hermes/.hermes/cron
+
+logs:
+  level: INFO
+  path: /home/USER/Obsidian/Delfos/Lucia/Agent-Hermes/.hermes/logs
+
+vault:
+  enabled: true
+  path: /home/USER/Obsidian/Delfos/Lucia/Agent-Hermes/.hermes/vault

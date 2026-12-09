@@ -1,0 +1,1 @@
+python-dotenv>=1.0.0\npydantic>=2.0.0\nhttpx>=0.25.0\naiohttp>=3.9.0\nbeautifulsoup4>=4.12.0\nlxml>=4.9.0\npyyaml>=6.0.0\nrich>=13.0.0\n

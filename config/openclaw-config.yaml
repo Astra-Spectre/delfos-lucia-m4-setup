@@ -1,0 +1,51 @@
+# Agent-OpenClaw Configuration
+# Espaço read-only para busca de contexto e pesquisa
+
+profile:
+  name: default
+  model: qwen35-9b
+  provider: llamacpp
+  host: 127.0.0.1
+  port: 8081
+
+workspace:
+  root: /home/USER/Obsidian/Delfos/Lucia/Agent-OpenClaw
+  scratch: /home/USER/.hermes/cache/scratch
+  
+memory:
+  enabled: false
+  max_chars: 0
+  # Agent-OpenClaw não usa memórias persistentes
+  
+skills:
+  enabled: true
+  path: /home/USER/Obsidian/Delfos/Lucia/Agent-Shared/skills
+  
+plugins:
+  enabled: false
+  # Sem plugins no modo read-only
+  
+cron:
+  enabled: false
+  # Sem cron jobs no modo read-only
+
+logs:
+  level: INFO
+  path: /home/USER/Obsidian/Delfos/Lucia/Agent-OpenClaw/.hermes/logs
+
+tools:
+  browser_exec: enabled
+  web_search: enabled
+  web_extract: enabled
+  read_file: enabled
+  search_files: enabled
+  terminal: enabled
+  vision_analyze: enabled
+  
+  # Tools disabled para Agent-OpenClaw
+  write_file: disabled
+  patch: disabled
+  execute_code: limited
+  manage_connections: disabled
+  memory: disabled
+  skill_manage: read-only
